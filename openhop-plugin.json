@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "waev.outpost",
+  "name": "waev:outpost",
+  "description": "Watch live MeshCore traffic, map packet paths and compare airtime. Enable Black Box for faster charts spanning days or weeks. Read-only HTTP guest access is off by default (port 8010 unless changed).",
+  "runtime": {
+    "type": "python",
+    "entrypoint": "waev-outpost-recorder"
+  },
+  "ui": {
+    "type": "application",
+    "entry": "ui/index.html"
+  }
+}
